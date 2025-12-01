@@ -1,0 +1,3 @@
+export default {
+  AVIATIONSTACK_KEY: "8e39aa69773499afc1e0635687331b5f",
+};
